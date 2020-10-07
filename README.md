@@ -2,6 +2,8 @@
 
 ## References and Links
 
+* https://docs.google.com/document/d/1K-0HNTorsgB0DspbVnFhbJfZ0atSVCgL7ZnacAqeZLE/edit#heading=h.fuwk65hkgrzs <= InCommon TAP: API AuthNZ in Current TAP Components and Environments
+* https://docs.google.com/document/d/1fhBqLqMD2Xy2BSe38bl38vaUPMZZusp09SzeC7IwQco/edit#heading=h.ye7iohncjz9 <= InCommon TAP: API AuthNZ Technologies
 * https://tools.ietf.org/html/rfc8725 <= RFC 8725 JSON Web Token Best Current Practices
 * https://owasp.org/www-project-api-security/ 
 * https://devblog.axway.com/apis/understand-your-api-security-need-oauth-or-openid-connect/ <= Axway Dev Blog: API Security: OAuth or OpenID Connect
