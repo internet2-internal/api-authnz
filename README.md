@@ -10,5 +10,5 @@
 * https://nordicapis.com/8-types-of-oauth-flows-and-powers/ <= brief rundown of each OAuth flow type
 * https://openid.net/developers/libraries/ <= OpenID and JWT Libraries, Products, and Tools
 * https://swagger.io/docs/specification/authentication/ <= OpenAPI 3 security schemes for AuthNZ; Lacks support for OIDC
-* https://www.zmartzone.eu/ <= Support for Open Source Access Management Software (Click Software on top nav bar)
+* https://www.zmartzone.eu/ <= Support for Open Source Access Management Software (Click 'Software' on top nav bar)
 * https://www.cilogon.org/ <= CILogon: An Integrated IAM Platform for Science
