@@ -9,4 +9,4 @@
 * https://curity.io/resources/architect/neo-security/what-is-neosecurity/ <= standards-based model of API AuthNZ
 * https://nordicapis.com/8-types-of-oauth-flows-and-powers/ <= brief rundown of each OAuth flow type
 * https://openid.net/developers/libraries/ <= OpenID and JWT Libraries, Products, and Tools
-* https://swagger.io/docs/specification/authentication/ <= OpenAPI 3 security schemes for AuthNZ
+* https://swagger.io/docs/specification/authentication/ <= OpenAPI 3 security schemes for AuthNZ; Lacks support for OIDC
