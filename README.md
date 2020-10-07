@@ -4,6 +4,7 @@
 
 * https://tools.ietf.org/html/rfc8725 <= RFC 8725 JSON Web Token Best Current Practices
 * https://owasp.org/www-project-api-security/ 
+* https://devblog.axway.com/apis/understand-your-api-security-need-oauth-or-openid-connect/ <= Axway Dev Blog: API Security, OAuth or OpenID Connect
 * https://nordicapis.com/the-difference-between-http-auth-api-keys-and-oauth/ <= comparing API Keys, HTTP Basic Authentication, and OAuth
 * https://curity.io/resources/architect/neo-security/what-is-neosecurity/ <= standards-based model of API AuthNZ
 * https://nordicapis.com/8-types-of-oauth-flows-and-powers/ <= brief rundown of each OAuth flow type
