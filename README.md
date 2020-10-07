@@ -8,3 +8,4 @@
 * https://nordicapis.com/the-difference-between-http-auth-api-keys-and-oauth/ <= comparing API Keys, HTTP Basic Authentication, and OAuth
 * https://curity.io/resources/architect/neo-security/what-is-neosecurity/ <= standards-based model of API AuthNZ
 * https://nordicapis.com/8-types-of-oauth-flows-and-powers/ <= brief rundown of each OAuth flow type
+* https://openid.net/developers/libraries/ <= OpenID and JWT Libraries, Products, and Tools
